@@ -3,35 +3,36 @@ import { HomeView } from "@/components/HomeView";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Fitran Hasby — Creative Technologist & Direct Response Video Engineer",
+    absolute: "Fitran Hasby | Video Editor & AI Filmmaker",
   },
   description:
-    "Portfolio of Fitran Hasby. Programmatic direct-response video engineering, motion design, Remotion workflows, and high-performance digital craft.",
+    "Portfolio of Fitran Hasby, a video editor and AI filmmaker crafting cinematic brand spots, AI short films, and direct-response video ads.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Fitran Hasby — Creative Technologist & Direct Response Video Engineer",
+    title: "Fitran Hasby | Video Editor & AI Filmmaker",
     description:
-      "Programmatic direct-response video engineering, motion design, Remotion workflows, and high-performance digital craft.",
+      "Cinematic brand spots, AI short films, and direct-response video ads cut for attention and action.",
     url: "/",
     siteName: "Fitran Hasby Portfolio",
-    locale: "id_ID",
+    locale: "en_US",
+    alternateLocale: ["id_ID"],
     type: "website",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Fitran Hasby — Creative Technologist & Video Engineer",
+        alt: "Fitran Hasby — Video Editor & AI Filmmaker",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fitran Hasby — Creative Technologist & Direct Response Video Engineer",
+    title: "Fitran Hasby | Video Editor & AI Filmmaker",
     description:
-      "Programmatic direct-response video engineering, motion design, Remotion workflows, and high-performance digital craft.",
+      "Cinematic brand spots, AI short films, and direct-response video ads cut for attention and action.",
     images: ["/og-image.png"],
   },
 };
